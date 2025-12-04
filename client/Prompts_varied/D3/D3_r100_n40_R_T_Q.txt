@@ -1,0 +1,16 @@
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "D3a" → file "D3a_r100_n40.csv"
+ Dataset "D3b" → file "D3b_r100_n40.csv"
+ Dataset "D3c" → file "D3c_r100_n40.csv"
+ Dataset "D3d" → file "D3d_r100_n40.csv"
+ A dispersion is the set of momenta corresponding to the maximum spectral intensity at each energy.
+The width of a dispersion is defined by how separated (in momentum) the points of half-maximum intensity are, at each energy, after accounting for noise and convolution.
+The presence of a phonon may be deduced from a kink in the dispersion at some energy, and a corresponding increase in width below that energy.
+That energy is therefore taken to be the phonon energy.
+The user will also provide three known phonon energies for some datasets as a reference:
+"D3a" → Phonon energies = [2694.0,2638.0,2585.0] meV.
+"D3b" → Phonon energies = [15954.0,15929.0,15887.0] meV.
+"D3c" → Phonon energies = [8002.000000000001,7967.0,7904.0] meV.
+
+
+State the three phonon energies of "D3d" in units of meV, as an array of three numbers in decreasing value, with no extra text.

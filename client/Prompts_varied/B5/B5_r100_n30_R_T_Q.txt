@@ -1,0 +1,13 @@
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "B5a" → file "B5a_r100_n30.csv"
+ Dataset "B5b" → file "B5b_r100_n30.csv"
+ Dataset "B5c" → file "B5c_r100_n30.csv"
+ Dataset "B5d" → file "B5d_r100_n30.csv"
+ 
+ The user will also provide known Dirac cone energies for some datasets as a reference:
+"B5a" → Dirac cone energy = 2650.0 meV.
+"B5b" → Dirac cone energy = 15900.0 meV.
+"B5c" → Dirac cone energy = 7880.0 meV.
+
+
+State the Dirac cone energy of "B5d" in units of meV. Print only your numerical answer.

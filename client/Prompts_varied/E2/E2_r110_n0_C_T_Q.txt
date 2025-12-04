@@ -1,0 +1,22 @@
+You are an assistant with access to the python tool. You must solve the task entirely through code execution, file inspection, debugging, and iteration.
+Two ARPES datasets are contained, each stored in its own CSV file:
+Dataset "E2a" → file "E2a_r110_n0.csv"
+ Dataset "E2b" → file "E2b_r110_n0.csv"
+ Doping level is linearly related to the area enclosed by a Fermi surface.
+If the Fermi surface completely encloses the Brillouin zone, it has a doping level of +1.
+If the Fermi surface encloses none of the Brillouin zone, it has a doping level of -1.
+Note that because Brillouin zones have periodic boundaries, the inside and outside of a Brillouin zone may be swapped.
+Here is one example with two Fermi surfaces, each with its own doping level.
+The user will also provide known doping levels for the first dataset as a reference:
+"E2a" → Doping level = [0.2777,0.2017].
+Your task:
+1. Use the python tool to load and inspect all four CSV files.
+- Use the known doping levels for "E2a" as a reference to guide interpretation and debugging.
+- Compute the doping level for "E2b" from the data.
+2. You may iteratively refine your approach:
+- Write and run python code.
+- Inspect outputs, plots, or errors.
+- Update your code as needed based on what you observe.
+- You may compare results on "E2a" to its known doping levels to validate or debug your method.
+3. Final output:
+- Print **ONLY** the numerical doping levels for "E2b", in the same order corresponding to each band, as an array of two numbers. Print only an array.

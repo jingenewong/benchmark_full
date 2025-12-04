@@ -1,0 +1,14 @@
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "B1a" → file "B1a_r100_n30.csv"
+ Dataset "B1b" → file "B1b_r100_n30.csv"
+ Dataset "B1c" → file "B1c_r100_n30.csv"
+ Dataset "B1d" → file "B1d_r100_n30.csv"
+ Fermi velocity is the gradient of a dispersion at the Fermi energy.
+
+ The user will also provide known Fermi velocities for some datasets as a reference:
+"B1a" → Fermi velocity = 0.10500000000000001.
+"B1b" → Fermi velocity = -0.13999999999999999.
+"B1c" → Fermi velocity = 0.18000000000000002.
+
+
+State the Fermi velocity of "B1d". Print only your numerical answer.

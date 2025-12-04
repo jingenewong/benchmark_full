@@ -1,0 +1,13 @@
+Two ARPES datasets are contained, each stored in its own CSV file:
+Dataset "E3a" → file "E3a_r110_n40.csv"
+ Dataset "E3b" → file "E3b_r110_n40.csv"
+ Doping level is linearly related to the area enclosed by a Fermi surface.
+If the Fermi surface completely encloses the Brillouin zone, it has a doping level of +1.
+If the Fermi surface encloses none of the Brillouin zone, it has a doping level of -1.
+Note that because Brillouin zones have periodic boundaries, the inside and outside of a Brillouin zone may be swapped.
+Here is one example with three Fermi surfaces, each with its own doping level.
+The user will also provide known doping levels for the first dataset as a reference:
+"E3a" → Doping level = [0.0925,-0.8288,-0.3254].
+
+
+State the doping levels of "E3b", in the same order corresponding to each band, as an array of three numbers. Print only an array.

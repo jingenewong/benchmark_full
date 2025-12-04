@@ -1,0 +1,13 @@
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "B4a" → file "B4a_r100_n0.csv"
+ Dataset "B4b" → file "B4b_r100_n0.csv"
+ Dataset "B4c" → file "B4c_r100_n0.csv"
+ Dataset "B4d" → file "B4d_r100_n0.csv"
+ 
+ The user will also provide known band bottom energies for some datasets as a reference:
+"B4a" → Band bottom energy = 2550.0 meV.
+"B4b" → Band bottom energy = 15800.0 meV.
+"B4c" → Band bottom energy = 7800.0 meV.
+
+
+State the band bottom energy of "B4d" in units of meV. Print only your numerical answer.

@@ -1,0 +1,21 @@
+You are an assistant with access to the python tool. You must solve the task entirely through code execution, file inspection, debugging, and iteration.
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "B3a" → file "B3a_r100_n20.csv"
+ Dataset "B3b" → file "B3b_r100_n20.csv"
+ Dataset "B3c" → file "B3c_r100_n20.csv"
+ Dataset "B3d" → file "B3d_r100_n20.csv"
+ 
+ The user will also provide known linear dispersions for some datasets as a reference, each stored in its own CSV file.
+A dispersion is the set of momenta corresponding to the maximum spectral intensity at each energy. Here are three examples with linear dispersions.
+Linear dispersion of "B3a" → array in file "B3a.csv"
+Your task:
+1. Use the python tool to load and inspect all four CSV files.
+- Use the known linear dispersions for "B3a", "B3b", and "B3c" as references to guide interpretation and debugging.
+- Compute the linear dispersion for "B3d" from the data.
+2. You may iteratively refine your approach:
+- Write and run python code.
+- Inspect outputs, plots, or errors.
+- Update your code as needed based on what you observe.
+- You may compare results on "B3a", "B3b", and "B3c" to their known linear dispersions to validate or debug your method.
+3. Final output:
+- Print **ONLY** the linear dispersion of "B3d" as an array of {num} numbers, with no extra text.

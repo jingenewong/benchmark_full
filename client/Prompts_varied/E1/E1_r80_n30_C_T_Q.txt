@@ -1,0 +1,25 @@
+You are an assistant with access to the python tool. You must solve the task entirely through code execution, file inspection, debugging, and iteration.
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "E1a" → file "E1a_r80_n30.csv"
+ Dataset "E1b" → file "E1b_r80_n30.csv"
+ Dataset "E1c" → file "E1c_r80_n30.csv"
+ Dataset "E1d" → file "E1d_r80_n30.csv"
+ Doping level is linearly related to the area enclosed by a Fermi surface.
+If the Fermi surface completely encloses the Brillouin zone, it has a doping level of +1.
+If the Fermi surface encloses none of the Brillouin zone, it has a doping level of -1.
+Note that because Brillouin zones have periodic boundaries, the inside and outside of a Brillouin zone may be swapped. Here are three examples.
+The user will also provide known doping levels for some datasets as a reference:
+"E1a" → Doping level = 0.2834.
+"E1b" → Doping level = 0.3611.
+"E1c" → Doping level = 0.7967.
+Your task:
+1. Use the python tool to load and inspect all four CSV files.
+- Use the known doping levels for "E1a", "E1b", and "E1c" as references to guide interpretation and debugging.
+- Compute the doping level for "E1d" from the data.
+2. You may iteratively refine your approach:
+- Write and run python code.
+- Inspect outputs, plots, or errors.
+- Update your code as needed based on what you observe.
+- You may compare results on "E1a", "E1b", and "E1c" to their known doping level to validate or debug your method.
+3. Final output:
+- Print **ONLY** the numerical doping level for "E1d" with no extra text.

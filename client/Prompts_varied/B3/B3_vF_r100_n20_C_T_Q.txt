@@ -1,0 +1,23 @@
+You are an assistant with access to the python tool. You must solve the task entirely through code execution, file inspection, debugging, and iteration.
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "B3a" → file "B3a_r100_n20.csv"
+ Dataset "B3b" → file "B3b_r100_n20.csv"
+ Dataset "B3c" → file "B3c_r100_n20.csv"
+ Dataset "B3d" → file "B3d_r100_n20.csv"
+ Fermi velocity is the gradient of a dispersion at the Fermi energy.
+
+ The user will also provide known Fermi velocities for some datasets as a reference:
+"B3a" → Fermi velocity = 0.10500000000000001.
+"B3b" → Fermi velocity = -0.13999999999999999.
+"B3c" → Fermi velocity = 0.18000000000000002.
+Your task:
+1. Use the python tool to load and inspect all four CSV files.
+- Use the Fermi velocities for "B3a", "B3b", and "B3c" as references to guide interpretation and debugging.
+- Compute the linear dispersion for "B3d" from the data.
+2. You may iteratively refine your approach:
+- Write and run python code.
+- Inspect outputs, plots, or errors.
+- Update your code as needed based on what you observe.
+- You may compare results on "B3a", "B3b", and "B3c" to their known Fermi velocities to validate or debug your method.
+3. Final output:
+- Print **ONLY** the numerical Fermi velocity of "B3d" with no extra text.

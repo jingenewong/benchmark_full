@@ -1,0 +1,22 @@
+You are an assistant with access to the python tool. You must solve the task entirely through code execution, file inspection, debugging, and iteration.
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "B4a" → file "B4a_r100_n30.csv"
+ Dataset "B4b" → file "B4b_r100_n30.csv"
+ Dataset "B4c" → file "B4c_r100_n30.csv"
+ Dataset "B4d" → file "B4d_r100_n30.csv"
+ 
+ The user will also provide known band bottom energies for some datasets as a reference:
+"B4a" → Band bottom energy = 2550.0 meV.
+"B4b" → Band bottom energy = 15800.0 meV.
+"B4c" → Band bottom energy = 7800.0 meV.
+Your task:
+1. Use the python tool to load and inspect all four CSV files.
+- Use the band bottom energies for "B4a", "B4b", and "B4c" as references to guide interpretation and debugging.
+- Compute the band bottom energy for "B4d" from the data.
+2. You may iteratively refine your approach:
+- Write and run python code.
+- Inspect outputs, plots, or errors.
+- Update your code as needed based on what you observe.
+- You may compare results on "B4a", "B4b", and "B4c" to their known band bottom energies to validate or debug your method.
+3. Final output:
+- Print **ONLY** the numerical band bottom energy of "B4d" with no extra text.

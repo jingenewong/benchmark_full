@@ -1,0 +1,22 @@
+You are an assistant with access to the python tool. You must solve the task entirely through code execution, file inspection, debugging, and iteration.
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "B5a" → file "B5a_r100_n20.csv"
+ Dataset "B5b" → file "B5b_r100_n20.csv"
+ Dataset "B5c" → file "B5c_r100_n20.csv"
+ Dataset "B5d" → file "B5d_r100_n20.csv"
+ 
+ The user will also provide known Dirac cone energies for some datasets as a reference:
+"B5a" → Dirac cone energy = 2650.0 meV.
+"B5b" → Dirac cone energy = 15900.0 meV.
+"B5c" → Dirac cone energy = 7880.0 meV.
+Your task:
+1. Use the python tool to load and inspect all four CSV files.
+- Use the Dirac cone energies for "B5a", "B5b", and "B5c" as references to guide interpretation and debugging.
+- Compute the Dirac cone energy for "B5d" from the data.
+2. You may iteratively refine your approach:
+- Write and run python code.
+- Inspect outputs, plots, or errors.
+- Update your code as needed based on what you observe.
+- You may compare results on "B5a", "B5b", and "B5c" to their known Dirac cone energies to validate or debug your method.
+3. Final output:
+- Print **ONLY** the numerical Dirac cone energy of "B5d" with no extra text.

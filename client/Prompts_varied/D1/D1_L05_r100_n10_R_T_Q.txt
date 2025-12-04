@@ -1,0 +1,16 @@
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "D1a" → file "D1a_L05_r100_n10.csv"
+ Dataset "D1b" → file "D1b_L05_r100_n10.csv"
+ Dataset "D1c" → file "D1c_L05_r100_n10.csv"
+ Dataset "D1d" → file "D1d_L05_r100_n10.csv"
+ A dispersion is the set of momenta corresponding to the maximum spectral intensity at each energy.
+The width of a dispersion is defined by how separated (in momentum) the points of half-maximum intensity are, at each energy, after accounting for noise and convolution.
+The presence of a phonon may be deduced from a kink in the dispersion at some energy, and a corresponding increase in width below that energy.
+That energy is therefore taken to be the phonon energy.
+The user will also provide known phonon energies for some datasets as a reference:
+"D1a" → Phonon energy = 2638.0 meV.
+"D1b" → Phonon energy = 15950.0 meV.
+"D1c" → Phonon energy = 7990.0 meV.
+
+
+State the phonon energy of "D1d" in units of meV. Print only your numerical answer.

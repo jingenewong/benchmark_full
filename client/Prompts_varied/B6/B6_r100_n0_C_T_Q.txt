@@ -1,0 +1,22 @@
+You are an assistant with access to the python tool. You must solve the task entirely through code execution, file inspection, debugging, and iteration.
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "B6a" → file "B6a_r100_n0.csv"
+ Dataset "B6b" → file "B6b_r100_n0.csv"
+ Dataset "B6c" → file "B6c_r100_n0.csv"
+ Dataset "B6d" → file "B6d_r100_n0.csv"
+ 
+ The user will also provide known superconducting gap energies for some datasets as a reference:
+"B6a" → superconducting gap energy = 32.0 meV.
+"B6b" → superconducting gap energy = 17.0 meV.
+"B6c" → superconducting gap energy = 25.0 meV.
+Your task:
+1. Use the python tool to load and inspect all four CSV files.
+- Use the superconducting gap energies for "B6a", "B6b", and "B6c" as references to guide interpretation and debugging.
+- Compute the superconducting gap energy for "B6d" from the data.
+2. You may iteratively refine your approach:
+- Write and run python code.
+- Inspect outputs, plots, or errors.
+- Update your code as needed based on what you observe.
+- You may compare results on "B6a", "B6b", and "B6c" to their known superconducting gap energies to validate or debug your method.
+3. Final output:
+- Print **ONLY** the numerical superconducting gap energy of "B6d" with no extra text.

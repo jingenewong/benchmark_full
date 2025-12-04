@@ -1,0 +1,26 @@
+You are an assistant with access to the python tool. You must solve the task entirely through code execution, file inspection, debugging, and iteration.
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "D3a" → file "D3a_r100_n0.csv"
+ Dataset "D3b" → file "D3b_r100_n0.csv"
+ Dataset "D3c" → file "D3c_r100_n0.csv"
+ Dataset "D3d" → file "D3d_r100_n0.csv"
+ A dispersion is the set of momenta corresponding to the maximum spectral intensity at each energy.
+The width of a dispersion is defined by how separated (in momentum) the points of half-maximum intensity are, at each energy, after accounting for noise and convolution.
+The presence of a phonon may be deduced from a kink in the dispersion at some energy, and a corresponding increase in width below that energy.
+That energy is therefore taken to be the phonon energy.
+The user will also provide three known phonon energies for some datasets as a reference:
+"D3a" → Phonon energies = [2694.0,2638.0,2585.0] meV.
+"D3b" → Phonon energies = [15954.0,15929.0,15887.0] meV.
+"D3c" → Phonon energies = [8002.000000000001,7967.0,7904.0] meV.
+Your task:
+1. Use the python tool to load and inspect all four CSV files.
+- Use the known phonon energies for "D3a", "D3b", and "D3c" as references to guide interpretation and debugging.
+- Compute the three phonon energies for "D3d" from the data.
+2. You may iteratively refine your approach:
+- Write and run python code.
+- Inspect outputs, plots, or errors.
+- Update your code as needed based on what you observe.
+- You may compare results on "D3a", "D3b", and "D3c" to their known phonon energies to validate or debug your method.
+3. Final output:
+- Use units of meV
+- Print **ONLY** the three numerical phonon energies for "D3d" as an array of three numbers in decreasing value, with no extra text.

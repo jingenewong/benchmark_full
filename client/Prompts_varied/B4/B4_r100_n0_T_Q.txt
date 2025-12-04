@@ -1,0 +1,12 @@
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "B4a" → file "B4a_r100_n0.csv"
+ Dataset "B4b" → file "B4b_r100_n0.csv"
+ Dataset "B4c" → file "B4c_r100_n0.csv"
+ Dataset "B4d" → file "B4d_r100_n0.csv"
+ 
+ The user will also provide known dispersions for some datasets as a reference, each stored in its own CSV file.
+A dispersion is the set of energies corresponding to the maximum spectral intensity at each momentum. Here are three examples.
+Dispersion of "B4a" → array in file "B4a.csv"
+
+
+State the dispersion of "B3d" as an array of {num} numbers. Print only an array.

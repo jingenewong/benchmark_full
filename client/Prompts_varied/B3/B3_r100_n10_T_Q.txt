@@ -1,0 +1,12 @@
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "B3a" → file "B3a_r100_n10.csv"
+ Dataset "B3b" → file "B3b_r100_n10.csv"
+ Dataset "B3c" → file "B3c_r100_n10.csv"
+ Dataset "B3d" → file "B3d_r100_n10.csv"
+ 
+ The user will also provide known linear dispersions for some datasets as a reference, each stored in its own CSV file.
+A dispersion is the set of momenta corresponding to the maximum spectral intensity at each energy. Here are three examples with linear dispersions.
+Linear dispersion of "B3a" → array in file "B3a.csv"
+
+
+State the linear dispersion of "B3d" as an array of {num} numbers. Print only an array.

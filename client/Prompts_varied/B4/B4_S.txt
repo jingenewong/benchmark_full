@@ -1,0 +1,12 @@
+[    nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan 24.9784 24.9706 24.9632 24.9562 24.9497 24.9435 24.9377
+ 24.9324 24.9275 24.9229 24.9188 24.9151 24.9118 24.9089 24.9064 24.9043
+ 24.9026 24.9014 24.9005 24.9001 24.9    24.9004 24.9012 24.9024 24.904
+ 24.906  24.9084 24.9112 24.9144 24.918  24.9221 24.9265 24.9314 24.9366
+ 24.9423 24.9484 24.9549 24.9618 24.9691 24.9768     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan]

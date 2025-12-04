@@ -1,0 +1,13 @@
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "C1a" → file "C1a_r100_n0.csv"
+ Dataset "C1b" → file "C1b_r100_n0.csv"
+ Dataset "C1c" → file "C1c_r100_n0.csv"
+ Dataset "C1d" → file "C1d_r100_n0.csv"
+ 
+ The user will also provide known widths for some datasets as a reference, each stored in its own CSV file.
+A dispersion is the set of momenta corresponding to the maximum spectral intensity at each energy.
+The width of a dispersion is defined by how separated (in momentum) the points of half-maximum intensity are, at each energy, after accounting for noise and convolution.
+Width of "C1a" → array in file "C1a.csv"
+
+
+State the width of "C1d" as an array of {num} numbers. Print only an array.

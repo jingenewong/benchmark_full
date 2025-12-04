@@ -1,0 +1,23 @@
+You are an assistant with access to the python tool. You must solve the task entirely through code execution, file inspection, debugging, and iteration.
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "A1a" → file "A1a_r75_n60.csv"
+ Dataset "A1b" → file "A1b_r75_n60.csv"
+ Dataset "A1c" → file "A1c_r75_n60.csv"
+ Dataset "A1d" → file "A1d_r75_n60.csv"
+ 
+ The user will also provide known Fermi energies for some datasets as a reference:
+"A1a" → Fermi energy = 2710.0 meV.
+"A1b" → Fermi energy = 15980.0 meV.
+"A1c" → Fermi energy = 8010.0 meV.
+Your task:
+1. Use the python tool to load and inspect all four CSV files.
+- Use the known Fermi energies for "A1a", "A1b", and "A1c" as references to guide interpretation and debugging.
+- Compute the Fermi energy for "A1d" from the data.
+2. You may iteratively refine your approach:
+- Write and run python code.
+- Inspect outputs, plots, or errors.
+- Update your code as needed based on what you observe.
+- You may compare results on "A1a", "A1b", and "A1c" to their known Fermi energies to validate or debug your method.
+3. Final output:
+- Use units of meV
+- Print **ONLY** the numerical Fermi energy for "A1d" with no extra text.

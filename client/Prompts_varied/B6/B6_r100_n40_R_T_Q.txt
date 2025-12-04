@@ -1,0 +1,13 @@
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "B6a" → file "B6a_r100_n40.csv"
+ Dataset "B6b" → file "B6b_r100_n40.csv"
+ Dataset "B6c" → file "B6c_r100_n40.csv"
+ Dataset "B6d" → file "B6d_r100_n40.csv"
+ 
+ The user will also provide known superconducting gap energies for some datasets as a reference:
+"B6a" → superconducting gap energy = 32.0 meV.
+"B6b" → superconducting gap energy = 17.0 meV.
+"B6c" → superconducting gap energy = 25.0 meV.
+
+
+State the superconducting gap energy of "B6d" in units of meV. Print only your numerical answer.

@@ -1,0 +1,16 @@
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "D2a" → file "D2a_r100_n40.csv"
+ Dataset "D2b" → file "D2b_r100_n40.csv"
+ Dataset "D2c" → file "D2c_r100_n40.csv"
+ Dataset "D2d" → file "D2d_r100_n40.csv"
+ A dispersion is the set of momenta corresponding to the maximum spectral intensity at each energy.
+The width of a dispersion is defined by how separated (in momentum) the points of half-maximum intensity are, at each energy, after accounting for noise and convolution.
+The presence of a phonon may be deduced from a kink in the dispersion at some energy, and a corresponding increase in width below that energy.
+That energy is therefore taken to be the phonon energy.
+The user will also provide two known phonon energies for some datasets as a reference:
+"D2a" → Phonon energies = [2638.0,2611.0] meV.
+"D2b" → Phonon energies = [15956.0,15893.0] meV.
+"D2c" → Phonon energies = [8000.0,7893.0] meV.
+
+
+State the two phonon energies of "D2d" in units of meV, as an array of two numbers in decreasing value, with no extra text.

@@ -1,0 +1,12 @@
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "B2a" → file "B2a_r100_n10.csv"
+ Dataset "B2b" → file "B2b_r100_n10.csv"
+ Dataset "B2c" → file "B2c_r100_n10.csv"
+ Dataset "B2d" → file "B2d_r100_n10.csv"
+ 
+ The user will also provide known quadratic dispersions for some datasets as a reference, each stored in its own CSV file.
+A dispersion is the set of momenta corresponding to the maximum spectral intensity at each energy. Here are three examples with linear dispersions.
+Quadratic dispersion of "B2a" → array in file "B2a.csv"
+
+
+State the quadratic dispersion of "B2d" as an array of {num} numbers. Print only an array.

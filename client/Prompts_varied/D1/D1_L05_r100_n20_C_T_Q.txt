@@ -1,0 +1,26 @@
+You are an assistant with access to the python tool. You must solve the task entirely through code execution, file inspection, debugging, and iteration.
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "D1a" → file "D1a_L05_r100_n20.csv"
+ Dataset "D1b" → file "D1b_L05_r100_n20.csv"
+ Dataset "D1c" → file "D1c_L05_r100_n20.csv"
+ Dataset "D1d" → file "D1d_L05_r100_n20.csv"
+ A dispersion is the set of momenta corresponding to the maximum spectral intensity at each energy.
+The width of a dispersion is defined by how separated (in momentum) the points of half-maximum intensity are, at each energy, after accounting for noise and convolution.
+The presence of a phonon may be deduced from a kink in the dispersion at some energy, and a corresponding increase in width below that energy.
+That energy is therefore taken to be the phonon energy.
+The user will also provide known phonon energies for some datasets as a reference:
+"D1a" → Phonon energy = 2638.0 meV.
+"D1b" → Phonon energy = 15950.0 meV.
+"D1c" → Phonon energy = 7990.0 meV.
+Your task:
+1. Use the python tool to load and inspect all four CSV files.
+- Use the known phonon energies for "D1a", "D1b", and "D1c" as references to guide interpretation and debugging.
+- Compute the phonon energy for "D1d" from the data.
+2. You may iteratively refine your approach:
+- Write and run python code.
+- Inspect outputs, plots, or errors.
+- Update your code as needed based on what you observe.
+- You may compare results on "D1a", "D1b", and "D1c" to their known phonon energies to validate or debug your method.
+3. Final output:
+- Use units of meV
+- Print **ONLY** the numerical phonon energy for "D1d" with no extra text.

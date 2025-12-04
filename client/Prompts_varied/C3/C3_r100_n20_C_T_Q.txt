@@ -1,0 +1,22 @@
+You are an assistant with access to the python tool. You must solve the task entirely through code execution, file inspection, debugging, and iteration.
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "C3a" → file "C3a_r100_n20.csv"
+ Dataset "C3b" → file "C3b_r100_n20.csv"
+ Dataset "C3c" → file "C3c_r100_n20.csv"
+ Dataset "C3d" → file "C3d_r100_n20.csv"
+ 
+ The user will also provide known widths for some datasets as a reference, each stored in its own CSV file.
+A dispersion is the set of momenta corresponding to the maximum spectral intensity at each energy.
+The width of a dispersion is defined by how separated (in momentum) the points of half-maximum intensity are, at each energy, after accounting for noise and convolution.
+Width of "C3a" → array in file "C3a.csv"
+Your task:
+1. Use the python tool to load and inspect all four CSV files.
+- Use the known widths for "C3a", "C3b", and "C3c" as references to guide interpretation and debugging.
+- Compute the width for "C3d" from the data.
+2. You may iteratively refine your approach:
+- Write and run python code.
+- Inspect outputs, plots, or errors.
+- Update your code as needed based on what you observe.
+- You may compare results on "C3a", "C3b", and "C3c" to their known width to validate or debug your method.
+3. Final output:
+- Print **ONLY** the width of "C3d" as an array of {num} numbers, with no extra text.

@@ -1,0 +1,23 @@
+[    nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan 24.9792 24.9752 24.9714 24.9677 24.964
+ 24.9605 24.957  24.9537 24.9504 24.9473 24.9442 24.9413 24.9385 24.9357
+ 24.9331 24.9306 24.9281 24.9258 24.9236 24.9214 24.9194 24.9175 24.9156
+ 24.9139 24.9123 24.9108 24.9093 24.908  24.9068 24.9057 24.9047 24.9037
+ 24.9029 24.9022 24.9016 24.9011 24.9007 24.9003 24.9001 24.9    24.9
+ 24.9001 24.9003 24.9006 24.901  24.9015 24.9021 24.9028 24.9036 24.9045
+ 24.9055 24.9066 24.9078 24.9091 24.9105 24.912  24.9136 24.9153 24.9171
+ 24.919  24.921  24.9231 24.9253 24.9277 24.9301 24.9326 24.9352 24.9379
+ 24.9407 24.9437 24.9467 24.9498 24.953  24.9563 24.9598 24.9633 24.9669
+ 24.9706 24.9745 24.9784     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan     nan     nan     nan     nan     nan     nan     nan
+     nan     nan]

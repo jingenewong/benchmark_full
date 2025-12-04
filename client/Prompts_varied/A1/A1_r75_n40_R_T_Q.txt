@@ -1,0 +1,13 @@
+Four ARPES datasets are contained, each stored in its own CSV file:
+Dataset "A1a" → file "A1a_r75_n40.csv"
+ Dataset "A1b" → file "A1b_r75_n40.csv"
+ Dataset "A1c" → file "A1c_r75_n40.csv"
+ Dataset "A1d" → file "A1d_r75_n40.csv"
+ 
+ The user will also provide known Fermi energies for some datasets as a reference:
+"A1a" → Fermi energy = 2710.0 meV.
+"A1b" → Fermi energy = 15980.0 meV.
+"A1c" → Fermi energy = 8010.0 meV.
+
+
+State the Fermi energy of "A1d" in units of meV. Print only your numerical answer.
